@@ -24,7 +24,8 @@ I love building things myself and presenting them afterwards.
 | Project | Description | Tech Stack | Status |
 |---|---|---|---|
 | 🕷️ **Word Counter Web App** | Web crawler that searches a website (up to 10 pages on the same domain) for a word, counts the matches and stores the results in a database, including login and report view | React, ASP.NET Core Web API, EF Core, SQL Server, HtmlAgilityPack | ✅ completed |
-| 🌀 **Fibonacci Spiral** | Calculates the Fibonacci sequence and visualises it as squares and a spiral in a desktop application, built entirely without AI tools | C#, WPF | 🛠️ in progress |
+| 🌀 **Fibonacci Spiral** | Calculates the Fibonacci sequence and visualises it as squares and a spiral in a desktop application, built entirely without AI tools | C#, WPF | ✅ completed |
+| 🔑 **License Assignment Tool** | Internal desktop application for assigning and managing software licenses | C#, WPF, EF Core, SQLite | 🛠️ in progress |
 
 ## 🛠️ Tech Stack
 
@@ -77,7 +78,8 @@ Mich begeistert es, Dinge selbst zu bauen und sie anschließend zu präsentieren
 | Projekt | Beschreibung | Technologien | Status |
 |---|---|---|---|
 | 🕷️ **Wortzähler-Webapp** | Webcrawler, der eine Website (bis zu 10 Seiten derselben Domain) nach einem Wort durchsucht, die Treffer zählt und in einer Datenbank speichert, inklusive Login und Report-Ansicht | React, ASP.NET Core Web API, EF Core, SQL Server, HtmlAgilityPack | ✅ abgeschlossen |
-| 🌀 **Fibonacci-Spirale** | Berechnet die Fibonacci-Folge und stellt sie als Quadrate und Spirale in einer Desktop-Anwendung dar, komplett ohne KI-Tools entwickelt | C#, WPF | 🛠️ in Arbeit |
+| 🌀 **Fibonacci-Spirale** | Berechnet die Fibonacci-Folge und stellt sie als Quadrate und Spirale in einer Desktop-Anwendung dar, komplett ohne KI-Tools entwickelt | C#, WPF | ✅ abgeschlossen |
+| 🔑 **Lizenzvergabe-Tool** | Interne Desktop-Anwendung zur Vergabe und Verwaltung von Softwarelizenzen | C#, WPF, EF Core, SQLite | 🛠️ in Arbeit |
 
 ### 🛠️ Technologien
 
