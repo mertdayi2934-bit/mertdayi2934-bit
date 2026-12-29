@@ -2,7 +2,8 @@
 
 Aspiring **Software Developer (Fachinformatiker für Anwendungsentwicklung)** from Augsburg, Germany.  
 After several years in the industrial sector, I made a deliberate switch to IT and will complete
-my retraining in summer 2027. Starting in October 2027, I plan to study **Business Information Systems**.
+my retraining in summer 2027. From August 2027, I'm looking for a
+**junior software developer position**, ideally working with ERP or CRM systems.
 
 I love building things myself and presenting them afterwards.
 
@@ -55,8 +56,8 @@ Feel free to reach out via LinkedIn or email.
 
 Angehender **Fachinformatiker für Anwendungsentwicklung** aus Augsburg.  
 Nach mehreren Jahren in der Industrie habe ich mich bewusst für die IT entschieden
-und schließe im Sommer 2027 meine Umschulung ab. Ab Oktober 2027 möchte ich
-**Wirtschaftsinformatik** studieren.
+und schließe im Sommer 2027 meine Umschulung ab. Ab August 2027 suche ich
+eine **Junior-Stelle in der Softwareentwicklung**, gern im ERP- oder CRM-Umfeld.
 
 Mich begeistert es, Dinge selbst zu bauen und sie anschließend zu präsentieren.
 
